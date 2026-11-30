@@ -1,0 +1,8 @@
+NEMOTRON PORTABLE - Windows / Ubuntu x64
+1. Extract the entire ZIP into a folder on your USB (exFAT recommended).
+2. On Windows with Internet, run PREPARAR-WINDOWS.bat. If PowerShell is restricted, ask the administrator.
+3. Wait for READY. On Windows run INICIAR-WINDOWS.bat. Refresh the browser after the model loads.
+4. On Ubuntu open a terminal in this folder and run: bash INICIAR-UBUNTU.sh
+5. Open http://127.0.0.1:8080 in your browser. Ctrl+C stops the server.
+CPU mode; 8 GB RAM minimum estimate, 16 GB recommended. USB must allow execution on Ubuntu; ask the administrator if it does not. Some systems may require compatible runtime libraries. No Internet after preparation. Not tested on your computer.
+Sources: https://github.com/ggml-org/llama.cpp/releases and https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-4B-GGUF
