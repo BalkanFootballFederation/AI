@@ -4,7 +4,7 @@ NVIDIA Nemotron Portable - Windows y Ubuntu x64
 2. Ejecuta PREPARAR-WINDOWS.bat con Internet. No requiere PowerShell.
 3. Cuando aparezca READY, ejecuta INICIAR-WINDOWS.bat.
 4. Abre http://127.0.0.1:8080 cuando el servidor este listo.
-5. Copia toda la carpeta a un pendrive exFAT con 16 GB libres.
-6. En Ubuntu, abre una terminal en la carpeta y ejecuta bash INICIAR-UBUNTU.sh.
-Si el sistema restringe la ejecucion desde USB, usa una ubicacion local autorizada. Ubuntu necesita bibliotecas compatibles y permisos de ejecucion. No desactives protecciones.
-Modelo y binarios se descargan durante la preparacion; despues no necesitas Internet. No probado en los equipos finales.
+5. Copia la carpeta completa a un USB exFAT con 16 GB libres. Conserva downloads/ubuntu.tar.gz.
+6. En Ubuntu, desde la carpeta, ejecuta bash INICIAR-UBUNTU.sh. El archivo comprimido se extrae temporalmente en tu carpeta personal, donde Linux puede crear los enlaces simbolicos. El modelo permanece en USB. Se elimina el directorio temporal al terminar normalmente.
+Usa solo equipos y ubicaciones donde tengas permiso de ejecutar el programa. No cambies las politicas de seguridad. Ubuntu requiere bibliotecas compatibles y espacio libre local.
+No se ha probado en los equipos finales.
